@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSUN Map Quiz</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CSUN Map Quiz</h1>
+        <p>How well do you know CSUN?</p>
+    </header>
+
+    <main>
+        <!-- quiz information -->
+        <section id="quiz-panel">
+            <h2>Map Quiz</h2>
+            <p>Double-click on the map to select the correct location.</p>
+
+            <!-- timer and high score -->
+            <div id="game-stats">
+                <div class="stat">
+                    <span>Time</span>
+                    <strong id="timer">00:00</strong>
+                </div>
+
+                <div class="stat">
+                    <span>High Score</span>
+                    <strong id="high-score">0/5</strong>
+                </div>
+            </div>
+
+            <p id="best-time">Best time: --</p>
+
+            <!-- current question -->
+            <p id="progress">Question 1 of 5</p>
+            <h3 id="question">Loading question...</h3>
+
+            <!-- previous answers -->
+            <div id="feedback"></div>
+
+            <!-- final results -->
+            <div id="results"></div>
+
+            <!-- restart the quiz -->
+            <button id="restart" type="button" disabled>
+                Restart Quiz
+            </button>
+        </section>
+
+        <!-- google map -->
+        <div id="map"></div>
+    </main>
+
+    <script src="script.js"></script>
+    <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBUi9cxy_0VopUA3F-MTjwVnPB0haiDWK0&loading=async&callback=initMap"></script>
+
+</body>
+</html>
